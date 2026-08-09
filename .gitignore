@@ -1,0 +1,4 @@
+.env
+.venv/
+__pycache__/
+employee_database.py
